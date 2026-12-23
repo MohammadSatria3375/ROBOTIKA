@@ -1,7 +1,15 @@
-# ESP32 Motor Controller
-**Sistem Kendali Nirkabel IoT (Blynk + OTA) & Antarmuka Serial Lokal (Python)**
+<div align="center">
 
-`ESP32` `C++` `Python` `Blynk`
+# ESP32 Motor Controller
+
+*Sistem Kendali Nirkabel IoT (Blynk + OTA) & Antarmuka Serial Lokal (Python)*
+
+![Hardware](https://shields.io)
+![Language](https://shields.io)
+![GUI](https://shields.io)
+![IoT Platform](https://shields.io)
+
+</div>
 
 ---
 
@@ -41,6 +49,10 @@ Tahapan pengembangan dan pengujian dikelompokkan ke dalam beberapa folder sesuai
 
 ---
 
+<div align="center">
+
 **Disusun oleh:**  
 **M. Satria Putra W.**  
 Program Studi Informatika — UPN "Veteran" Jawa Timur
+
+</div>
