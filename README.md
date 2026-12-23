@@ -3,12 +3,6 @@
 # ESP32 Motor Controller
 
 *Sistem Kendali Nirkabel IoT (Blynk + OTA) & Antarmuka Serial Lokal (Python)*
-
-![Hardware](https://shields.io)
-![Language](https://shields.io)
-![GUI](https://shields.io)
-![IoT Platform](https://shields.io)
-
 </div>
 
 ---
